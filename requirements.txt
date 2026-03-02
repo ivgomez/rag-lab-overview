@@ -1,0 +1,18 @@
+# requirements.txt — Ejercicios RAG
+# Python 3.11 requerido
+#
+# Instalar con:
+#   pip install -r requirements.txt
+#
+# Modelos Ollama requeridos:
+#   ollama pull llama3.2:latest
+#   ollama pull nomic-embed-text:latest
+#   ollama pull gpt-oss:20b          (para ejercicios 2 y 6)
+
+langchain==0.3.0
+langchain-core==0.3.0
+langchain-community==0.3.0
+langchain-ollama==0.2.0
+chromadb==0.5.0
+requests>=2.32.0
+pydantic>=2.0.0
